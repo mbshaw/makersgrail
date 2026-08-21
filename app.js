@@ -47,7 +47,7 @@
 
   async function init() {
     const params = new URLSearchParams(location.search);
-    const dataUrl = params.get('data') || 'data/making.json';
+    const dataUrl = params.get('data') || './data/making.json';
     const [config, data] = await Promise.all([loadJson('config.json'), loadJson(dataUrl)]);
 
     state.config = config;
