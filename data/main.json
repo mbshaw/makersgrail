@@ -1,0 +1,132 @@
+{
+  "title": "Things I've Made",
+  "subtitle": "Projects, skills and courses",
+  "tracks": [
+    { "id": "blacksmithing", "label": "Blacksmithing", "color": "#d62828", "order": 1 },
+    { "id": "silversmithing", "label": "Silversmithing", "color": "#7b2cbf", "order": 2 },
+    { "id": "sewing", "label": "Sewing", "color": "#e0a800", "order": 3 },
+    { "id": "woodwork", "label": "Woodwork", "color": "#2a9d4b", "order": 4 }
+  ],
+  "events": [
+    {
+      "id": "cider-press",
+      "date": "2010",
+      "tracks": ["brewing","wood"],
+      "type": "course",
+      "title": "Cider press",
+      "secondary": "",
+      "description": "."
+    },
+    {
+      "id": "Coracle",
+      "date": "2010",
+      "tracks": ["Boats","wood"],
+      "type": "course",
+      "title": "Coracle building",
+      "secondary": "Weekend workshop",
+      "description": "",
+      "meta": {
+        "Provider": "Greenwood centre",
+        "Duration": "2 days"
+      }
+    },
+    {
+      "id": "ArcticKit",
+      "date": "2001",
+      "tracks": ["woodwork"],
+      "type": "skill",
+      "title": "Arctic Kit",
+      "secondary": "",
+      "description": ""
+    },
+    {
+      "id": "Blacksmith-intro",
+      "date": "2010",
+      "tracks": ["blacksmithing"],
+      "primaryTrack": "blacksmithing",
+      "type": "course",
+      "title": "Fire poker with wooden handle",
+      "secondary": "Forged steel with turned oak handle",
+      "description": "A forged fire poker combining a tapered steel shaft with a turned and oil-finished oak handle.",
+      "url": "https://example.com/projects/fire-poker",
+      "images": [],
+      "meta": {
+        "Materials": "Mild steel, oak",
+        "Status": "Complete"
+      }
+    },
+    {
+      "id": "Bushcraft-making",
+      "date": "2010/11/01",
+      "tracks": ["silversmithing"],
+      "type": "course",
+      "title": "Bushcraft making",
+      "secondary": "",
+      "description": ""
+    },
+    {
+      "id": "ring-course",
+      "date": "2023-09",
+      "tracks": ["silversmithing"],
+      "type": "course",
+      "title": "Ring making workshop",
+      "secondary": "Sterling silver band ring",
+      "description": "A short course focused on measuring, forming, soldering and finishing a simple ring."
+    },
+    {
+      "id": "silver-ring",
+      "date": "2024-01",
+      "tracks": ["silversmithing"],
+      "type": "project",
+      "title": "Textured silver ring",
+      "secondary": "Sterling silver with hammered finish",
+      "description": "A simple sterling silver ring with a planished texture and polished edges.",
+      "meta": {
+        "Material": "Sterling silver"
+      }
+    },
+    {
+      "id": "machine-sewing",
+      "date": "2024-04",
+      "tracks": ["sewing"],
+      "type": "skill",
+      "title": "Machine sewing basics",
+      "secondary": "Seams, hems and zipper practice",
+      "description": "Practice using a domestic sewing machine and controlling seam allowances."
+    },
+    {
+      "id": "tool-roll",
+      "date": "2024-10",
+      "tracks": ["sewing", "blacksmithing"],
+      "primaryTrack": "sewing",
+      "type": "project",
+      "title": "Canvas blacksmithing tool roll",
+      "secondary": "Heavy canvas with leather ties",
+      "description": "A roll-up organizer designed around the dimensions of frequently used forging tools.",
+      "meta": {
+        "Materials": "Canvas, leather, brass hardware"
+      }
+    },
+    {
+      "id": "jewellery-box",
+      "date": "2025",
+      "tracks": ["woodwork", "silversmithing"],
+      "primaryTrack": "woodwork",
+      "type": "project",
+      "title": "Jewellery box with silver inlay",
+      "secondary": "Woodwork and silversmithing crossover",
+      "description": "A small wooden box incorporating a simple silver inlay detail."
+    }
+  ],
+  "connections": [
+    { "from": "basic-forging", "to": "intro-blacksmithing", "type": "direct" },
+    { "from": "intro-blacksmithing", "to": "fire-poker", "type": "direct" },
+    { "from": "basic-turning", "to": "fire-poker", "type": "supporting" },
+    { "from": "silver-soldering", "to": "ring-course", "type": "direct" },
+    { "from": "ring-course", "to": "silver-ring", "type": "direct" },
+    { "from": "machine-sewing", "to": "tool-roll", "type": "direct" },
+    { "from": "intro-blacksmithing", "to": "tool-roll", "type": "supporting" },
+    { "from": "basic-turning", "to": "jewellery-box", "type": "direct" },
+    { "from": "silver-soldering", "to": "jewellery-box", "type": "supporting" }
+  ]
+}
