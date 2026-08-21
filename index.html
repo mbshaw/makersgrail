@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A data-driven SVG timeline for projects, skills, courses and related work.">
+  <title>Making Timeline</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div>
+      <p class="eyebrow">A visual history</p>
+      <h1 id="page-title">Making Timeline</h1>
+      <p id="page-subtitle" class="subtitle"></p>
+    </div>
+    <div class="header-actions">
+      <button id="help-button" class="button button-secondary" type="button">Help</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="toolbar" aria-label="Timeline controls">
+      <label class="search-field">
+        <span class="sr-only">Search events</span>
+        <input id="search-input" type="search" placeholder="Search projects, skills…" autocomplete="off">
+      </label>
+
+      <div id="track-filters" class="filter-group" aria-label="Filter by track"></div>
+      <div id="type-filters" class="filter-group" aria-label="Filter by event type"></div>
+
+      <div class="toolbar-spacer"></div>
+
+      <div class="button-group" aria-label="Zoom controls">
+        <button id="zoom-out" class="icon-button" type="button" aria-label="Zoom out">−</button>
+        <button id="zoom-reset" class="icon-button" type="button" aria-label="Reset zoom">1:1</button>
+        <button id="zoom-in" class="icon-button" type="button" aria-label="Zoom in">+</button>
+      </div>
+
+      <div class="export-menu">
+        <button id="export-button" class="button button-secondary" type="button" aria-expanded="false">Export ▾</button>
+        <div id="export-options" class="menu" hidden>
+          <button type="button" data-export="svg">Download SVG</button>
+          <button type="button" data-export="png">Download PNG</button>
+          <button type="button" data-export="print">Print / PDF</button>
+        </div>
+      </div>
+
+      <button id="reset-filters" class="button button-secondary" type="button">Reset filters</button>
+    </section>
+
+    <section class="timeline-shell" aria-label="Timeline visualization">
+      <div id="loading" class="loading">Loading timeline…</div>
+      <div id="error" class="error" hidden></div>
+
+      <div id="desktop-view" class="desktop-view">
+        <svg id="timeline-svg" role="img" aria-labelledby="svg-title svg-desc">
+          <title id="svg-title">Project timeline</title>
+          <desc id="svg-desc">Chronological events arranged across skill and hobby tracks.</desc>
+        </svg>
+      </div>
+
+      <div id="mobile-view" class="mobile-view" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <aside id="details-panel" class="details-panel" aria-hidden="true" aria-label="Event details">
+    <button id="details-close" class="details-close" type="button" aria-label="Close details">×</button>
+    <div id="details-content"></div>
+  </aside>
+  <div id="panel-scrim" class="panel-scrim" hidden></div>
+
+  <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+
+  <dialog id="help-dialog" class="help-dialog">
+    <form method="dialog">
+      <button class="details-close" aria-label="Close help">×</button>
+      <h2>Using the timeline</h2>
+      <p>Hover an event to highlight its direct relationships. Click an event to open its detail panel. Use the track and type chips to filter the diagram, and drag the diagram to pan after zooming.</p>
+      <p>To load another dataset on the same site, use <code>?data=data/your-file.json</code>.</p>
+      <button class="button" value="close">Close</button>
+    </form>
+  </dialog>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>

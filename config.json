@@ -1,0 +1,46 @@
+{
+  "dateDisplay": "month-year",
+  "spreadEventsWithinYear": true,
+  "eventClick": "details",
+  "hoverHighlight": "direct-neighbours",
+  "mobileBreakpoint": 760,
+  "layout": {
+    "top": 110,
+    "bottom": 60,
+    "leftAxisWidth": 86,
+    "trackGap": 92,
+    "rightListGap": 90,
+    "rightListWidth": 330,
+    "yearMinHeight": 92,
+    "eventSpacing": 30
+  },
+  "eventTypes": {
+    "project": {
+      "label": "Project",
+      "shape": "circle",
+      "fill": "solid"
+    },
+    "skill": {
+      "label": "Skill",
+      "shape": "circle",
+      "fill": "outline"
+    },
+    "course": {
+      "label": "Course",
+      "shape": "square",
+      "fill": "solid"
+    }
+  },
+  "connectionTypes": {
+    "direct": {
+      "label": "Direct progression",
+      "style": "solid",
+      "width": 2.5
+    },
+    "supporting": {
+      "label": "Supporting skill",
+      "style": "dotted",
+      "width": 2
+    }
+  }
+}
